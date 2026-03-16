@@ -1,0 +1,95 @@
+:root {
+  --bg-gradient: linear-gradient(135deg, #f4f9ff 0%, #eef5ff 40%, #f9fbff 100%);
+  --panel-shadow: 0 12px 32px rgba(45, 92, 160, 0.12);
+  --card-radius: 16px;
+  --main-text: #1f2d3d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: 'PingFang SC', 'Microsoft YaHei', sans-serif;
+  color: var(--main-text);
+  background: var(--bg-gradient);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.login-main {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.login-card {
+  width: min(460px, 100%);
+  border-radius: var(--card-radius);
+  box-shadow: var(--panel-shadow);
+}
+
+.dashboard-layout {
+  min-height: 100vh;
+  background: transparent;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(90deg, #264f87 0%, #3469b2 100%);
+  padding: 12px 24px;
+  box-shadow: 0 10px 24px rgba(20, 53, 100, 0.25);
+}
+
+.dashboard-content {
+  padding: 18px;
+  background: transparent;
+}
+
+.container {
+  max-width: 1360px;
+  margin: 0 auto;
+}
+
+.panel-card {
+  border-radius: var(--card-radius);
+  box-shadow: var(--panel-shadow);
+}
+
+.ant-card {
+  border-radius: 14px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ant-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(15, 50, 90, 0.13);
+}
+
+.delete-confirm-panel {
+  padding: 12px;
+  border-radius: 10px;
+  background: #fff7f7;
+  border: 1px solid #ffe1e1;
+}
+
+@media (max-width: 768px) {
+  .dashboard-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    height: auto;
+  }
+
+  .dashboard-content {
+    padding: 12px;
+  }
+}

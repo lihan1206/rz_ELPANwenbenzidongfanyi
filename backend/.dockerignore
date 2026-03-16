@@ -1,0 +1,15 @@
+__pycache__
+*.pyc
+*.pyo
+.venv
+venv
+.env
+.git
+target
+coverage
+.pytest_cache
+tests
+test
+**/__tests__
+**/*.spec.py
+**/*.test.py

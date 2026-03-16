@@ -1,0 +1,13 @@
+node_modules
+dist
+.git
+coverage
+playwright-report
+cypress
+tests
+test
+**/__tests__
+**/*.spec.ts
+**/*.spec.tsx
+**/*.test.ts
+**/*.test.tsx
